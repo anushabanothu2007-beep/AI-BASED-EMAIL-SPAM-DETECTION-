@@ -1,0 +1,21 @@
+text,label
+"Congratulations! You won a free lottery prize",spam
+"Click here to claim your reward",spam
+"Get free money immediately",spam
+"Limited offer buy now",spam
+"You are a lucky winner",spam
+"Claim your free gift today",spam
+"Urgent lottery prize waiting",spam
+"Win cash now",spam
+"Meeting scheduled for tomorrow",ham
+"Please submit your assignment",ham
+"Your college timetable is ready",ham
+"Project discussion at 10 AM",ham
+"Please find the attached report",ham
+"Your exam results are available",ham
+"Can we meet this afternoon",ham
+"Thank you for your response",ham
+"Please attend the college seminar",ham
+"Your class starts at 9 AM",ham
+"Get your free mobile recharge now",spam
+"You have won a special prize",spam
